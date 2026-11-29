@@ -26,7 +26,7 @@
 <h2>Installation</h2>
 <p>
     <h3>GUI</h3>
-    Here is a <a href="https://github.com/dododo25/renpy-cracken/releases">link</a> to the latest version of executable files.
+    Here is a <a href="https://github.com/dober29/renpy-cracken/releases">link</a> to the latest version of executable files.
 </p>
 <p>
     <h3>Console</h3>
@@ -54,6 +54,6 @@ pip install .</pre>
     </ol>
 </p>
 
-If you have any other questions or suggestions, please leave them on "<a href="https://github.com/dododo25/renpy-cracken/issues">Issues</a>" page.
+If you have any other questions or suggestions, please leave them on "<a href="https://github.com/dober29/renpy-cracken/issues">Issues</a>" page.
 
 That's it. Hope you'll enjoy 🐦

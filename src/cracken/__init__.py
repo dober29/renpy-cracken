@@ -12,7 +12,7 @@ from renpy.sl2.slast import SLPython
 
 FILE_COMMENT = '''
 # This file was reconstructed by renpy-cracken
-# https://github.com/dododo25/renpy-cracken
+# https://github.com/dober29/renpy-cracken
 '''
 
 is_file = loader.is_file

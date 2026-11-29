@@ -48,7 +48,7 @@ class MainFrame(wx.Frame):
         self.Close(True)
 
     def OnGithubLink(self, _):
-        webbrowser.open('https://github.com/dododo25/renpy-cracken', new=0, autoraise=True)
+        webbrowser.open('https://github.com/dober29/renpy-cracken', new=0, autoraise=True)
 
     def OnBuyCoffeeLink(self, _):
-        webbrowser.open('https://ko-fi.com/dododo25', new=0, autoraise=True)
+        webbrowser.open('https://ko-fi.com/dober29', new=0, autoraise=True)
